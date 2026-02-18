@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Request</title>
+</head>
+<body>
+    <h1>Add New Request</h1>
+    <form method="POST">
+        <label>Title:</label><br>
+        <input type="text" name="title" required><br><br>
+
+        <label>Type:</label><br>
+        <select name="type">
+            <option value="feature">Feature</option>
+            <option value="bug">Bug</option>
+            <option value="tech debt">Tech Debt</option>
+            <option value="customer request">Customer Request</option>
+        </select><br><br>
+
+        <label>Urgency (1-5):</label><br>
+        <input type="number" name="urgency" min="1" max="5" required><br><br>
+
+        <label>Impact (1-5):</label><br>
+        <input type="number" name="impact" min="1" max="5" required><br><br>
+
+        <label>Effort (1-5):</label><br>
+        <input type="number" name="effort" min="1" max="5" required><br><br>
+
+        <input type="submit" value="Add Request">
+    </form>
+</body>
+</html>

@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "title": "Fix login bug",
+        "type": "bug",
+        "urgency": 5,
+        "impact": 4,
+        "effort": 2,
+        "status": "done"
+    },
+    {
+        "id": 2,
+        "title": "Add new feature X",
+        "type": "feature",
+        "urgency": 3,
+        "impact": 5,
+        "effort": 4,
+        "status": "todo"
+    },
+    {
+        "id": 3,
+        "title": "Refactor payment module",
+        "type": "tech debt",
+        "urgency": 2,
+        "impact": 5,
+        "effort": 5,
+        "status": "todo"
+    },
+    {
+        "id": 4,
+        "title": "Fix mobile layout issue",
+        "type": "bug",
+        "urgency": 4,
+        "impact": 3,
+        "effort": 3,
+        "status": "todo"
+    },
+    {
+        "id": 5,
+        "title": "Integrate analytics dashboard",
+        "type": "feature",
+        "urgency": 3,
+        "impact": 4,
+        "effort": 6,
+        "status": "todo"
+    },
+    {
+        "id": 6,
+        "title": "Update documentation",
+        "type": "tech debt",
+        "urgency": 1,
+        "impact": 2,
+        "effort": 2,
+        "status": "todo"
+    },
+    {
+        "id": 7,
+        "title": "Customer requested dark mode",
+        "type": "customer request",
+        "urgency": 4,
+        "impact": 4,
+        "effort": 3,
+        "status": "todo"
+    },
+    {
+        "id": 8,
+        "title": "Fix API response delay",
+        "type": "bug",
+        "urgency": 5,
+        "impact": 5,
+        "effort": 4,
+        "status": "todo"
+    },
+    {
+        "id": 9,
+        "title": "Add export to CSV feature",
+        "type": "feature",
+        "urgency": 3,
+        "impact": 3,
+        "effort": 3,
+        "status": "todo"
+    },
+    {
+        "id": 10,
+        "title": "Optimize image loading",
+        "type": "tech debt",
+        "urgency": 3,
+        "impact": 4,
+        "effort": 4,
+        "status": "todo"
+    },
+    {
+        "id": 11,
+        "title": "bug",
+        "type": "bug",
+        "urgency": 4,
+        "impact": 3,
+        "effort": 4,
+        "status": "todo"
+    },
+    {
+        "id": 12,
+        "title": "bug",
+        "type": "bug",
+        "urgency": 4,
+        "impact": 3,
+        "effort": 3,
+        "status": "todo"
+    }
+]

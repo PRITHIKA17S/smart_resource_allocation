@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Resource Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Smart Resource Allocation Dashboard</h1>
+    
+    <!-- Alerts Section -->
+    <div class="alerts">
+        {% for alert in alerts %}
+            <div class="alert">{{ alert }}</div>
+        {% endfor %}
+    </div>
+
+    <!-- Add New Request Button -->
+    <a href="{{ url_for('add_request') }}">Add New Request</a>
+
+    <!-- Kanban / Task Cards -->
+    <div class="kanban">
+        {% for r in requests %}
+            <div class="card {{ r.status }}">
+                <h3>{{ r.title }}</h3>
+                <p>Type: {{ r.type }}</p>
+                <p>Urgency: {{ r.urgency }} | Impact: {{ r.impact }} | Effort: {{ r.effort }}</p>
+                <p>Priority Score: {{ r.priority }}</p>
+                <p>Status: {{ r.status }}</p>
+                {% if r.status != "done" %}
+                <a href="{{ url_for('update_status', request_id=r.id, status='done') }}">Mark Done</a>
+                {% endif %}
+            </div>
+        {% endfor %}
+    </div>
+
+    <!-- Include script.js for interactivity -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
